@@ -1,0 +1,3 @@
+[submodule "_vectors"]
+	path = _vectors
+	url = git@github.com:barum/tessera-vectors.git
