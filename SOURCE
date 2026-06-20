@@ -1,5 +1,5 @@
 hub_repo=github.com/barum/tessera
-hub_sha=3af8581643f8e77f5c7b2fede70c944d265135af
+hub_sha=ebc59bc9de8ee35a1c2bc984fc11c66a4df8095b
 hub_ref=HEAD
 generated=Python mirror (tessera-id, tessera-hash, tessera-seal flat-module packages + conformance runner)
 vectors=tessera-vectors @ v1.3.2 (git submodule _vectors)
