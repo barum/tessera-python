@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Replay the frozen tessera-vectors against this mirror's Python implementations.
-# Expected: python 297 PASS / 0 FAIL / 6 SKIP (id + hash + seal incl. 9 hybrid).
+# Expected: python 298 PASS / 0 FAIL / 6 SKIP (id + hash + seal incl. 9 hybrid).
 set -u -o pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 VEC="$HERE/_vectors/vectors"
@@ -20,4 +20,4 @@ for sub in tessera-id tessera-hash tessera-seal; do
   done
 done
 echo ""; echo "python  PASS=$pass  FAIL=$fail  SKIP=$skip  (hard=$hard)"
-[ "$fail" -eq 0 ] && [ "$hard" -eq 0 ] && [ "$pass" -eq 297 ] && [ "$skip" -eq 6 ] && { echo "BYTE-IDENTITY OK"; exit 0; } || { echo "MISMATCH (expected 297/0/6)"; exit 1; }
+[ "$fail" -eq 0 ] && [ "$hard" -eq 0 ] && [ "$pass" -eq 298 ] && [ "$skip" -eq 6 ] && { echo "BYTE-IDENTITY OK"; exit 0; } || { echo "MISMATCH (expected 298/0/6)"; exit 1; }

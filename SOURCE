@@ -1,6 +1,6 @@
 hub_repo=github.com/barum/tessera
-hub_sha=48d8c938c9b0ed44a21aae02ebc8584c253a2ad7
+hub_sha=3af8581643f8e77f5c7b2fede70c944d265135af
 hub_ref=HEAD
 generated=Python mirror (tessera-id, tessera-hash, tessera-seal flat-module packages + conformance runner)
-vectors=tessera-vectors @ v1.3.1 (git submodule _vectors)
+vectors=tessera-vectors @ v1.3.2 (git submodule _vectors)
 note=generated from hub HEAD (v1.3.1 manifests + hybrid 0x06 TSEAL-00030..34)
