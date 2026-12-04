@@ -1,3 +1,5 @@
+> **Archived.** This mirror is no longer updated. The project is now **Ostrakon** and is developed and published from the monorepo: https://github.com/barum/ostrakon
+
 # tessera-python
 
 Pure-Python reference implementations of the three **Tessera** post-quantum-era wire formats:
